@@ -1,0 +1,123 @@
+{
+  "images": [
+    {
+      "id": 1,
+      "file_name": "lab_images/apple.jpg",
+      "width": 2418,
+      "height": 2192
+    },
+    {
+      "id": 2,
+      "file_name": "lab_images/banana.jpg",
+      "width": 3030,
+      "height": 2670
+    },
+    {
+      "id": 3,
+      "file_name": "lab_images/carrot.jpg",
+      "width": 800,
+      "height": 533
+    },
+    {
+      "id": 4,
+      "file_name": "lab_images/green_apple.jpg",
+      "width": 630,
+      "height": 472
+    },
+    {
+      "id": 5,
+      "file_name": "lab_images/orange.jpg",
+      "width": 3024,
+      "height": 4032
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 1,
+      "category_id": 4,
+      "bbox": [
+        241,
+        219,
+        1936,
+        1754
+      ],
+      "area": 3395744,
+      "iscrowd": 0
+    },
+    {
+      "id": 2,
+      "image_id": 2,
+      "category_id": 2,
+      "bbox": [
+        303,
+        267,
+        2424,
+        2136
+      ],
+      "area": 5177664,
+      "iscrowd": 0
+    },
+    {
+      "id": 3,
+      "image_id": 3,
+      "category_id": 3,
+      "bbox": [
+        80,
+        53,
+        640,
+        427
+      ],
+      "area": 273280,
+      "iscrowd": 0
+    },
+    {
+      "id": 4,
+      "image_id": 4,
+      "category_id": 4,
+      "bbox": [
+        63,
+        47,
+        504,
+        378
+      ],
+      "area": 190512,
+      "iscrowd": 0
+    },
+    {
+      "id": 5,
+      "image_id": 5,
+      "category_id": 1,
+      "bbox": [
+        302,
+        403,
+        2420,
+        3226
+      ],
+      "area": 7806920,
+      "iscrowd": 0
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "апельсин",
+      "supercategory": "продукты"
+    },
+    {
+      "id": 2,
+      "name": "банан",
+      "supercategory": "продукты"
+    },
+    {
+      "id": 3,
+      "name": "морковь",
+      "supercategory": "продукты"
+    },
+    {
+      "id": 4,
+      "name": "яблоко",
+      "supercategory": "продукты"
+    }
+  ]
+}
