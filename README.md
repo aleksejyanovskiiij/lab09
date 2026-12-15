@@ -2,7 +2,7 @@
 
 ## Описание проекта
 
-Проект посвящен разведочному анализу данных (EDA) для задач компьютерного зрения. В качестве набора данных используются 5 фотографий фруктов и овощей, относящихся к 4 классам.
+Проект посвящен разведочному анализу данных (EDA) для задач компьютерного зрения. В качестве набора данных используются 10 фотографий фруктов и овощей, относящихся к 4 классам.
 
 Цель работы - исследовать характеристики изображений, проверить наличие дубликатов и оценить качество учебной разметки в формате COCO.
 
@@ -15,15 +15,30 @@
 
 ## Набор данных
 
-Изображения получены с Wikimedia Commons. Ссылки на источники, сведения об авторах и лицензиях приведены в ноутбуке.
+Пять исходных фотографий получены с Wikimedia Commons. Для расширения набора из интернета скачаны ещё пять сторонних фотографий уже представленных фруктов: два яблока, два банана и один апельсин. Каждая добавленная фотография сохранена в `lab_images/`. Сведения об авторах и лицензиях всех файлов приведены в ноутбуке.
 
 | Файл | Класс | Разрешение, px |
 | --- | --- | --- |
 | apple.jpg | Яблоко | 2418 x 2192 |
+| apple_granny_smith.jpg | Яблоко | 100 x 100 |
+| apple_red_delicious.jpg | Яблоко | 100 x 100 |
 | banana.jpg | Банан | 3030 x 2670 |
+| banana_peeled.jpg | Банан | 770 x 1052 |
+| banana_yellow.jpg | Банан | 100 x 100 |
 | carrot.jpg | Морковь | 800 x 533 |
 | green_apple.jpg | Яблоко | 630 x 472 |
 | orange.jpg | Апельсин | 3024 x 4032 |
+| orange_fruit.jpg | Апельсин | 3520 x 2260 |
+
+### Источники добавленных фотографий
+
+| Файл | Источник | Автор | Лицензия |
+| --- | --- | --- | --- |
+| `apple_granny_smith.jpg` | [Fruits-360 · Granny Smith](https://github.com/fruits-360/fruits-360-100x100/blob/main/Training/Apple%20Granny%20Smith%201/0_100.jpg) | Horea Mureșan, Mihai Oltean | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `apple_red_delicious.jpg` | [Fruits-360 · Red Delicious](https://github.com/fruits-360/fruits-360-100x100/blob/main/Training/Apple%20Red%20Delicious%201/100_100.jpg) | Horea Mureșan, Mihai Oltean | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `banana_peeled.jpg` | [Wikimedia Commons · Banana (partially peeled).jpg](https://commons.wikimedia.org/wiki/File:Banana_%28partially_peeled%29.jpg) | Fir0002/Flagstaffotos, версия Captain-n00dle | [GFDL 1.2](https://www.gnu.org/licenses/old-licenses/fdl-1.2.html) |
+| `banana_yellow.jpg` | [Fruits-360 · Banana](https://github.com/fruits-360/fruits-360-100x100/blob/main/Training/Banana%201/0_100.jpg) | Horea Mureșan, Mihai Oltean | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `orange_fruit.jpg` | [Wikimedia Commons · Orange-Fruit-Pieces.jpg](https://commons.wikimedia.org/wiki/File:Orange-Fruit-Pieces.jpg) | Evan-Amos | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 
 ## Используемые технологии
 
@@ -83,14 +98,14 @@ jupyter notebook lab9_eda.ipynb
 
 ## Результаты анализа
 
-- Все 5 изображений успешно читаются и имеют цветовой режим RGB.
-- Разрешения всех изображений различаются.
+- Все 10 изображений успешно читаются и имеют цветовой режим RGB.
+- В наборе восемь разных разрешений. Размер 100 × 100 встречается у трёх фотографий из Fruits-360.
 - Средняя яркость варьируется от 101,73 до 235,19.
-- Контраст, измеряемый стандартным отклонением яркости пикселей, составляет от 31,96 до 68,92.
+- Контраст, измеряемый стандартным отклонением яркости пикселей, составляет от 31,96 до 80,91.
 - Точные дубликаты по MD5 не обнаружены.
-- Кандидаты в почти дубликаты по aHash при пороге 5 бит не обнаружены в исходной выборке.
+- Кандидаты в почти дубликаты по aHash при пороге 5 бит не обнаружены среди десяти фотографий.
 - Контрольная JPEG-копия банана обнаружена с расстоянием Хэмминга 0, несмотря на различие MD5.
-- В файле COCO содержится 5 аннотаций для 4 классов. Все изображения имеют разметку, размеры всех рамок положительны.
+- В файле COCO содержится 10 аннотаций для 4 классов. Все изображения имеют разметку, размеры всех рамок положительны.
 
 ## Выводы
 

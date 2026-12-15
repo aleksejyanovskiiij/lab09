@@ -8,27 +8,57 @@
     },
     {
       "id": 2,
+      "file_name": "lab_images/apple_granny_smith.jpg",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "id": 3,
+      "file_name": "lab_images/apple_red_delicious.jpg",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "id": 4,
       "file_name": "lab_images/banana.jpg",
       "width": 3030,
       "height": 2670
     },
     {
-      "id": 3,
+      "id": 5,
+      "file_name": "lab_images/banana_peeled.jpg",
+      "width": 770,
+      "height": 1052
+    },
+    {
+      "id": 6,
+      "file_name": "lab_images/banana_yellow.jpg",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "id": 7,
       "file_name": "lab_images/carrot.jpg",
       "width": 800,
       "height": 533
     },
     {
-      "id": 4,
+      "id": 8,
       "file_name": "lab_images/green_apple.jpg",
       "width": 630,
       "height": 472
     },
     {
-      "id": 5,
+      "id": 9,
       "file_name": "lab_images/orange.jpg",
       "width": 3024,
       "height": 4032
+    },
+    {
+      "id": 10,
+      "file_name": "lab_images/orange_fruit.jpg",
+      "width": 3520,
+      "height": 2260
     }
   ],
   "annotations": [
@@ -48,6 +78,32 @@
     {
       "id": 2,
       "image_id": 2,
+      "category_id": 4,
+      "bbox": [
+        10,
+        10,
+        80,
+        80
+      ],
+      "area": 6400,
+      "iscrowd": 0
+    },
+    {
+      "id": 3,
+      "image_id": 3,
+      "category_id": 4,
+      "bbox": [
+        10,
+        10,
+        80,
+        80
+      ],
+      "area": 6400,
+      "iscrowd": 0
+    },
+    {
+      "id": 4,
+      "image_id": 4,
       "category_id": 2,
       "bbox": [
         303,
@@ -59,8 +115,34 @@
       "iscrowd": 0
     },
     {
-      "id": 3,
-      "image_id": 3,
+      "id": 5,
+      "image_id": 5,
+      "category_id": 2,
+      "bbox": [
+        77,
+        105,
+        616,
+        842
+      ],
+      "area": 518672,
+      "iscrowd": 0
+    },
+    {
+      "id": 6,
+      "image_id": 6,
+      "category_id": 2,
+      "bbox": [
+        10,
+        10,
+        80,
+        80
+      ],
+      "area": 6400,
+      "iscrowd": 0
+    },
+    {
+      "id": 7,
+      "image_id": 7,
       "category_id": 3,
       "bbox": [
         80,
@@ -72,8 +154,8 @@
       "iscrowd": 0
     },
     {
-      "id": 4,
-      "image_id": 4,
+      "id": 8,
+      "image_id": 8,
       "category_id": 4,
       "bbox": [
         63,
@@ -85,8 +167,8 @@
       "iscrowd": 0
     },
     {
-      "id": 5,
-      "image_id": 5,
+      "id": 9,
+      "image_id": 9,
       "category_id": 1,
       "bbox": [
         302,
@@ -95,6 +177,19 @@
         3226
       ],
       "area": 7806920,
+      "iscrowd": 0
+    },
+    {
+      "id": 10,
+      "image_id": 10,
+      "category_id": 1,
+      "bbox": [
+        352,
+        226,
+        2816,
+        1808
+      ],
+      "area": 5091328,
       "iscrowd": 0
     }
   ],
